@@ -48,7 +48,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-white text-[#0F1D36]">
+    <div className="min-h-screen bg-[#FCFBF7] text-[#0F1D36]">
       <Navbar onOpenRegister={(mode) => handleOpenRegister(mode)} />
 
       <main>
