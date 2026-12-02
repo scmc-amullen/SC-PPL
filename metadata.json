@@ -1,0 +1,6 @@
+{
+  "name": "Schoolcraft College PPL",
+  "description": "Personal & Professional Learning (PPL) at Schoolcraft College — browse non-credit classes, youth camps, workforce workshops, and register online.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
