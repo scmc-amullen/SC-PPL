@@ -185,37 +185,38 @@ export function RegistrationModal({
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="bg-white w-full max-w-5xl max-h-[90vh] rounded-2xl shadow-xl border border-slate-200 flex flex-col overflow-hidden">
+      <div className="bg-white w-full max-w-5xl max-h-[90vh] rounded-3xl shadow-xl border border-[#EAE5D9] flex flex-col overflow-hidden">
         {/* Modal Header */}
-        <div className="px-6 py-4 bg-[#0D224C] text-white flex items-center justify-between gap-4 shrink-0">
+        <div className="px-6 py-5 bg-[#0D224C] text-white flex items-center justify-between gap-4 shrink-0">
           <div>
-            <h2 id="ppl-modal-title" className="font-display font-bold text-lg sm:text-xl">
+            <h2 id="ppl-modal-title" className="font-display font-semibold text-xl sm:text-2xl">
               Schoolcraft College PPL Registration
             </h2>
-            <p className="text-xs text-slate-300">
+            <p className="text-sm text-slate-200 mt-0.5">
               Non-credit Personal &amp; Professional Learning · Livonia, MI &amp; Online
             </p>
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="p-2 text-slate-200 hover:text-white hover:bg-white/10 rounded-lg transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] text-white bg-white/15 hover:bg-white/25 rounded-full text-sm font-semibold transition-colors cursor-pointer shrink-0"
             aria-label="Close registration window"
           >
-            <X className="w-5 h-5" />
+            <X className="w-4 h-4" />
+            <span>Close</span>
           </button>
         </div>
 
         {/* Mode Switcher Bar */}
-        <div className="px-6 py-3 bg-[#F6F7F9] border-b border-slate-200 flex flex-wrap items-center justify-between gap-3 shrink-0">
-          <div className="flex items-center gap-1.5 bg-slate-200/70 p-1 rounded-xl">
+        <div className="px-6 py-3.5 bg-[#FCFBF7] border-b border-[#EAE5D9] flex flex-wrap items-center justify-between gap-3 shrink-0">
+          <div className="flex flex-wrap items-center gap-2">
             <button
               type="button"
               onClick={() => setMode('browse')}
-              className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors whitespace-nowrap cursor-pointer ${
+              className={`px-4 py-2.5 min-h-[44px] rounded-full text-sm font-semibold transition-colors whitespace-nowrap cursor-pointer ${
                 mode === 'browse'
-                  ? 'bg-white text-[#0F1D36] shadow-xs'
-                  : 'text-[#4B5565] hover:text-[#0F1D36]'
+                  ? 'bg-[#0F1D36] text-white'
+                  : 'bg-[#F2EFE8] text-[#2A3444] hover:text-[#0F1D36]'
               }`}
             >
               1. Browse Classes ({PPL_COURSES.length})
@@ -223,10 +224,10 @@ export function RegistrationModal({
             <button
               type="button"
               onClick={() => setMode('register')}
-              className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors whitespace-nowrap cursor-pointer ${
+              className={`px-4 py-2.5 min-h-[44px] rounded-full text-sm font-semibold transition-colors whitespace-nowrap cursor-pointer ${
                 mode === 'register'
-                  ? 'bg-[#E8A317] text-white shadow-xs'
-                  : 'text-[#4B5565] hover:text-[#0F1D36]'
+                  ? 'bg-[#E8A317] text-white'
+                  : 'bg-[#F2EFE8] text-[#2A3444] hover:text-[#0F1D36]'
               }`}
             >
               2. Complete Registration ({selectedCourses.length})
@@ -234,13 +235,13 @@ export function RegistrationModal({
             <button
               type="button"
               onClick={() => setMode('guide')}
-              className={`px-3.5 py-1.5 rounded-lg text-xs font-semibold transition-colors whitespace-nowrap cursor-pointer ${
+              className={`px-4 py-2.5 min-h-[44px] rounded-full text-sm font-semibold transition-colors whitespace-nowrap cursor-pointer ${
                 mode === 'guide'
-                  ? 'bg-white text-[#0F1D36] shadow-xs'
-                  : 'text-[#4B5565] hover:text-[#0F1D36]'
+                  ? 'bg-[#0F1D36] text-white'
+                  : 'bg-[#F2EFE8] text-[#2A3444] hover:text-[#0F1D36]'
               }`}
             >
-              How to Register &amp; Dates
+              Phone &amp; Mail Help
             </button>
           </div>
 
@@ -248,12 +249,12 @@ export function RegistrationModal({
             <button
               type="button"
               onClick={() => setMode('register')}
-              className="inline-flex items-center gap-2 px-4 py-1.5 bg-[#E8A317] hover:bg-[#D18F0B] text-white text-xs font-semibold rounded-lg transition-colors whitespace-nowrap cursor-pointer tabular-nums"
+              className="inline-flex items-center gap-2 px-5 py-2.5 min-h-[44px] bg-[#E8A317] hover:bg-[#D18F0B] text-white text-sm font-semibold rounded-full transition-colors whitespace-nowrap cursor-pointer tabular-nums"
             >
               <span>
-                Proceed to Register ({selectedCourses.length} · ${totalTuition})
+                Finish Registration ({selectedCourses.length} · ${totalTuition})
               </span>
-              <ArrowRight className="w-3.5 h-3.5" />
+              <ArrowRight className="w-4 h-4" />
             </button>
           )}
         </div>
